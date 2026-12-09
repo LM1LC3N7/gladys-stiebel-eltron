@@ -198,3 +198,4 @@ up to date at the end of every milestone.
   store, the core and the forum were checked when the batch was reserved
   (post #275). No Docker on this PC: the image was not built locally. The
   store validator runs at publication (main session).
+- Logo (2026-12-09): permitted. Official logo from the header of https://www.stiebel-eltron.com/en/home.html (logo-stiebel-eltron-red-black.svg, unchanged, on a white card with clear space); the public brand page https://www.stiebel-eltron.com/en/home/company/brandbox/brand-elements.html only asks for an unchanged logo, minimum size and clear space. Owner STIEBEL ELTRON GmbH & Co. KG read in the imprint (/en/info/imprint.html).

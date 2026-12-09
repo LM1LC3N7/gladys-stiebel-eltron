@@ -153,3 +153,5 @@ command". One command at a time, and at least 3 seconds between two writes
 Ported from [pystiebeleltron](https://github.com/ThyMYthOS/python-stiebel-eltron)
 (Martin Fuchs and contributors, MIT, version 0.9.2), the library of Home
 Assistant's STIEBEL ELTRON integration. Apache-2.0 license.
+
+STIEBEL ELTRON and its logo are trademarks of STIEBEL ELTRON GmbH & Co. KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by STIEBEL ELTRON GmbH & Co. KG.

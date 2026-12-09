@@ -61,3 +61,5 @@ used); the WPM operating modes are numbered from the manual; the emergency
 and LWZ manual modes are never selected nor left; the hot water setpoint is
 capped (65 °C by default, 65 °C at most, 60 °C on a WPM) and each command re-reads the
 parameters right before writing.
+
+STIEBEL ELTRON and its logo are trademarks of STIEBEL ELTRON GmbH & Co. KG. This integration is unofficial and is not affiliated with, endorsed or sponsored by STIEBEL ELTRON GmbH & Co. KG.

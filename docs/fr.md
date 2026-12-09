@@ -162,3 +162,5 @@ donne « L'ISG a refusé la commande ». Une commande à la fois, et
 Portage de [pystiebeleltron](https://github.com/ThyMYthOS/python-stiebel-eltron)
 (Martin Fuchs et contributeurs, MIT, version 0.9.2), la bibliothèque de
 l'intégration STIEBEL ELTRON de Home Assistant. Licence Apache-2.0.
+
+STIEBEL ELTRON et son logo sont des marques de STIEBEL ELTRON GmbH & Co. KG. Cette intégration est non officielle, sans lien avec STIEBEL ELTRON GmbH & Co. KG ni approuvée par STIEBEL ELTRON GmbH & Co. KG.
